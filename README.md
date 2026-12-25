@@ -91,3 +91,18 @@
 ## 著作权、许可证声明和致谢
 
 - AI写的代码，也不知道它都抄了谁的代码，在此一并感谢了！
+
+
+## 🤝 Contributing
+Read contribution guide before submitting PR. Search to avoid duplicate issues.
+## 💬 Support
+- Bug report: https://github.com/HarperVeyraor/myDV/issues
+- General discussion: https://github.com/HarperVeyraor/myDV/discussions
+## ⭐ Star History
+[![Star History Chart](https://api.star-history.com/svg?repos=HarperVeyraor/myDV&type=Date)](https://star-history.com/#HarperVeyraor/myDV&Date)
+## 🙏 Acknowledgements
+Thanks to all contributors and dependencies.
+## ⚠️ Disclaimer
+For research purpose only. Users must comply with applicable laws.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg) © HarperVeyraor
